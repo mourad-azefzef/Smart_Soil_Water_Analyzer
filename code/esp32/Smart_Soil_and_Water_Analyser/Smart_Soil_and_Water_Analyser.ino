@@ -10,9 +10,9 @@
 #include <ArduinoJson.h>
 
 // ---- Wi-Fi et Raspberry Pi ----
-const char* WIFI_SSID = "MAHDI8220";
+const char* WIFI_SSID = "VOTRE_WIFI";
 const char* WIFI_PASS = "votre_mot_de_passe";
-const char* URL_SOL = "http://192.168.137.135:8001/api/measurements/soil";
+const char* URL_SOL = "http://192.168.x.x:8001/api/measurements/soil";
 
 // ---- Broches ----
 const int PIN_CLK = 18;   // encodeur

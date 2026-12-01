@@ -6,6 +6,8 @@ code/backend/mesures.db
 # Modèle entraîné : régénéré par python -m app.modele
 modele/modele_cultures.joblib
 modele/modele_cultures.json
+code/backend/modele_cultures.joblib
+code/backend/modele_cultures.json
 # Flutter et Android (fichiers générés)
 build/
 .dart_tool/

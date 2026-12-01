@@ -8,7 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
 // Adresse du Raspberry Pi sur le point d'accès du PC.
-const String serveur = 'http://192.168.137.135:8001';
+const String serveur = 'http://192.168.x.x:8001';
 
 // Palette anime
 const Color _rose = Color(0xFFFF6FAE);
